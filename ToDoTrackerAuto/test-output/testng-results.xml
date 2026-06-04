@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="5" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-28T09:08:20 IST" name="Default suite" finished-at="2026-05-28T09:10:06 IST" duration-ms="105599">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@724f138e]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-05-28T09:08:20 IST" name="Default test" finished-at="2026-05-28T09:10:06 IST" duration-ms="105599">
+      <class name="tests.TestNGToDo">
+        <test-method is-config="true" signature="openApp()[pri:0, instance:tests.TestNGToDo@4a9cc6cb]" started-at="2026-05-28T09:08:20 IST" name="openApp" finished-at="2026-05-28T09:08:33 IST" duration-ms="12246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method signature="createTasks()[pri:1, instance:tests.TestNGToDo@4a9cc6cb]" started-at="2026-05-28T09:08:33 IST" name="createTasks" finished-at="2026-05-28T09:09:23 IST" duration-ms="50082" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTasks -->
+        <test-method signature="updateTask()[pri:0, instance:tests.TestNGToDo@4a9cc6cb]" started-at="2026-05-28T09:09:23 IST" name="updateTask" finished-at="2026-05-28T09:09:31 IST" depends-on-methods="tests.TestNGToDo.createTasks" duration-ms="8717" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateTask -->
+        <test-method signature="completeTask()[pri:0, instance:tests.TestNGToDo@4a9cc6cb]" started-at="2026-05-28T09:09:32 IST" name="completeTask" finished-at="2026-05-28T09:09:33 IST" depends-on-methods="tests.TestNGToDo.updateTask" duration-ms="1559" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeTask -->
+        <test-method signature="calcTotal()[pri:2, instance:tests.TestNGToDo@4a9cc6cb]" started-at="2026-05-28T09:09:33 IST" name="calcTotal" finished-at="2026-05-28T09:09:35 IST" depends-on-methods="tests.TestNGToDo.completeTask" duration-ms="1509" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- calcTotal -->
+        <test-method signature="checkCountdown()[pri:10, instance:tests.TestNGToDo@4a9cc6cb]" started-at="2026-05-28T09:09:35 IST" name="checkCountdown" finished-at="2026-05-28T09:09:35 IST" duration-ms="117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkCountdown -->
+        <test-method is-config="true" signature="deleteTask()[pri:0, instance:tests.TestNGToDo@4a9cc6cb]" started-at="2026-05-28T09:09:35 IST" name="deleteTask" finished-at="2026-05-28T09:09:40 IST" duration-ms="5035" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteTask -->
+      </class> <!-- tests.TestNGToDo -->
+      <class name="runner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.TestRunner@724f138e]" started-at="2026-05-28T09:09:40 IST" name="setUpClass" finished-at="2026-05-28T09:09:41 IST" duration-ms="1188" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@74baaba6]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@724f138e]" started-at="2026-05-28T09:09:41 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-05-28T09:10:06 IST" duration-ms="24854" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Full Task Flow"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["ToDo Tracker"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.NoSuchSessionException">
+            <message>
+              <![CDATA[invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5b09985f963ef0f039a64c4741a2e4a4, executeScript {args=[], script=document.getElementById('startTimeInput').value='10:00'}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63367}, goog:processID: 10512, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63367/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5b09985f963ef0f039a64c4741a2e4a4]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5b09985f963ef0f039a64c4741a2e4a4, executeScript {args=[], script=document.getElementById('startTimeInput').value='10:00'}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63367}, goog:processID: 10512, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63367/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5b09985f963ef0f039a64c4741a2e4a4
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:604)
+at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:535)
+at pages.ToDoPage.setTime(ToDoPage.java:85)
+at pages.ToDoPage.createTasksFromExcel(ToDoPage.java:184)
+at stepDefinition.ToDoSteps.createTasks(ToDoSteps.java:22)
+at ✽.User creates tasks from Excel(file:///C:/Users/2488634/Downloads/ToDoTrackerAuto/ToDoTrackerAuto/src/test/resources/features/todo.feature:7)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchSessionException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.TestRunner@724f138e]" started-at="2026-05-28T09:10:06 IST" name="tearDownClass" finished-at="2026-05-28T09:10:06 IST" duration-ms="49" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.TestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
